@@ -59,8 +59,7 @@ chmod +x setup-vm.sh
 ./setup-vm.sh
 ```
 
-> **Note:** Your `.env` file with API keys is included in the private repo.
-> No need to upload it separately — `git clone` brings everything.
+> **API keys are not included in the repository.** After setup, edit `~/cryptotrader/.env` on the VM and add your own keys before starting the engine. Do not commit that file.
 
 ### 4. (Optional) Upload Your DuckDB History
 

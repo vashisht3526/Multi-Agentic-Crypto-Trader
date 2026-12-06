@@ -5,8 +5,10 @@ __pycache__/
 *.pyo
 .ruff_cache/
 
-# Environment (tracked because repo is PRIVATE — never make this repo public!)
-# .env
+# Local credentials
+.env
+.env.*
+!.env.example
 
 # Database (large binary files)
 *.duckdb

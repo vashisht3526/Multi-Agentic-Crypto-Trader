@@ -71,10 +71,10 @@ echo "  Installed $(pip list 2>/dev/null | wc -l) packages."
 # ── 4. Verify .env file ────────────────────────────────────
 echo "[4/6] Checking .env file..."
 if [ -f "${APP_DIR}/.env" ]; then
-    echo "  .env file found ✓ (shipped with repo)"
+    echo "  Local .env file found ✓"
 else
     echo "  ⚠  WARNING: .env file missing! Copying from .env.example..."
-    cp "${APP_DIR}/.env.example" "${APP_DIR}/.env"
+    (umask 077; cp "${APP_DIR}/.env.example" "${APP_DIR}/.env")
     echo "  Please edit it:  nano ${APP_DIR}/.env"
 fi
 
